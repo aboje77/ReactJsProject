@@ -1,0 +1,15 @@
+/* 
+  Layout styles for the demo card gallery 
+  - Uses flexbox to center cards and add spacing between them
+*/
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+h1 {
+  text-align: center;
+}
+.app{
+  background-color: azure;
+}
